@@ -1,0 +1,25 @@
+input:
+  # event file to use from the parent directory
+  event_file: study_events_with_prev_3h.yaml
+  # name of the input data source to use
+  # see ../datasources.yaml
+  datasource: opera_nimbus_rain_rate
+
+nowcasts:
+  # list of nowcast models to use
+  models: ["extrapolation","simvp_plus","steps"]
+  # this is for the additional experiments in the appendix where SimVP+ is
+  # used without the CDF transformation
+  #models: ["simvp_plus_np"]
+  # length of the nowcasts to generate 
+  # with the 15-minute time step, generate three-hour nowcasts by setting this
+  # to 12
+  num_timesteps: 12
+
+output:
+  # minimum rain rate value to use in the nowcasts
+  # values below this threshold are set to zero
+  zero_rain_rate_threshold: 0.5
+  # output path
+  path:
+

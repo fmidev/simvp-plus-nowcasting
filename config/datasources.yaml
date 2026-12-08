@@ -1,0 +1,20 @@
+# input data source definitions for OPERA Odyssey and NIMBUS composites
+# the configuration here matched the structure of the FMI data archives
+
+opera_nimbus_rain_rate:
+  path: "/arch/radar/raw"
+  path_fmt: "%Y/%m/%d/eu_compo/NIMBUS"
+  fn_pattern: "T_PAAH22_C_EUOC_%Y%m%d%H%M%S"
+  fn_ext: hdf
+  timestep: 15
+  importer: odim_hdf5
+  quantity: RATE
+
+opera_odyssey_rain_rate:
+  path: "/arch/radar/raw"
+  path_fmt: "%Y/%m/%d/eu_compo/Odyssey"
+  fn_pattern: "T_PAAH21_C_EUOC_%Y%m%d%H%M%S"
+  fn_ext: hdf
+  timestep: 15
+  importer: odim_hdf5
+  quantity: RATE

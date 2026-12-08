@@ -1,0 +1,38 @@
+# configuration of nowcast models
+# common parameters
+# - num_input_timesteps: number of past input time steps to use (including the
+#   start time if the nowcast)
+extrapolation:
+  num_input_timesteps: 6
+persistence:
+  num_input_timesteps: 1
+simvp_plus:
+  num_input_timesteps: 4
+  kwargs:
+    # parameters of the LSS transformation
+    c: 0.02
+    mu: -0.9658317
+    sigma: 1.2609862
+    # enable/disable the CDF transformation
+    use_cdf_transform: true
+    # pytorch checkpoint containing the SimVP model
+    model_filename: ../trained_models/no_decay_mean_logcosh_log_PAAH_15min_epoch=21-val_loss=0.0182.ckpt
+simvp_plus_np:
+  num_input_timesteps: 4
+  kwargs:
+    c: 0.02
+    mu: -0.9658317
+    sigma: 1.2609862
+    use_cdf_transform: false
+    model_filename: ../trained_models/no_decay_mean_logcosh_log_PAAH_15min_epoch=21-val_loss=0.0182.ckpt
+steps:
+  num_input_timesteps: 6
+  kwargs:
+    n_cascade_levels: 8
+    n_ens_members: 48
+    precip_thr: 0
+    kmperpixel: 2
+    timestep: 15
+    vel_pert_method:
+    vel_pert_kwargs:
+    num_workers: 24

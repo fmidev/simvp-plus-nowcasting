@@ -1,0 +1,9 @@
+# configuration of the optical flow method used by the pySTEPS nowcast models
+
+preprocessing:
+  log_transform: true
+
+kwargs:
+  verbose: true
+  lk_kwargs:
+    nr_levels: 6
