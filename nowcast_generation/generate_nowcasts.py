@@ -11,6 +11,7 @@ Configuration files
 
 Input
 -----
+- yaml file containing event definitions
 - OPERA rain rate composites in ODIM HDF5 format
 
 Output
