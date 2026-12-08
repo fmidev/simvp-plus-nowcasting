@@ -57,7 +57,7 @@ class STEPSCallback:
 def get(model_name):
     if model_name == "extrapolation":
         return extrapolation
-    elif "simvp_plus" in model_name:
+    elif model_name == "simvp_plus":
         return simvp_plus
     elif model_name == "steps":
         return steps

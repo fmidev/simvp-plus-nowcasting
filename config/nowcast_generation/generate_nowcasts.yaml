@@ -7,6 +7,9 @@ input:
 
 nowcasts:
   # list of nowcast models to use
+  # - extrapolation: extrapolation nowcast implemented in pySTEPS
+  # - simvp_plus: deterministic SimVP+ (SimVP+-D)
+  # - steps: STEPS ensemble nowcast implemented in pySTEPS
   models: ["extrapolation","simvp_plus","steps"]
   # this is for the additional experiments in the appendix where SimVP+ is
   # used without the CDF transformation
