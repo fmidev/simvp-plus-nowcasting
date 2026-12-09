@@ -1,0 +1,23 @@
+# path containing deterministic nowcasts
+nowcast_path: /data/seppo/INLINE/nowcast_paperi/deterministic_nowcasts
+# selected time
+time: "202508040300"
+# nowcasts for which the CDFs are plotted (observed CDF is always plotted)
+nowcast_models: ["simvp_plus","simvp_plus_np"]
+# selected lead time
+leadtime: 60
+# selected region to use for calculating the CDF
+# if none, the whole spatial domain is used
+crop_rect:
+# if set to true, exclude pixels where precipitation observations are missing
+# otherwise, missing values are set to zero
+use_obs_mask: true
+# x- and y-ranges of the plots
+plot_x_range: [0.5,5]
+#plot_y_range: [0.975,1]
+plot_y_range: [0.95,1]
+
+# labels to use for the nowcast models
+method_labels:
+  simvp_plus: SimVP+
+  simvp_plus_np: SimVP+-NP
