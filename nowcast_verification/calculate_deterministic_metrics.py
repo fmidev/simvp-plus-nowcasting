@@ -26,6 +26,8 @@ import yaml
 
 from pysteps.verification import detcatscores, detcontscores, spatialscores
 
+from nowcast_verification import util as verif_util
+
 import datasources
 import util
 
@@ -146,7 +148,7 @@ for event_name in events.keys():
             for nowcast_method in nowcast_methods:
                 try:
                     if nowcast_method == "persistence":
-                        nowcast_raster = util.get_persistence_nowcast(
+                        nowcast_raster = verif_util.get_persistence_nowcast(
                             curtime, config_datasource, 1, bbox=bbox
                         )[0]
                     else:
