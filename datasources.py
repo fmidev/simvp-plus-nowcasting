@@ -39,6 +39,31 @@ def get_nowcast_error_filename(time, path, model, leadtime):
     return os.path.join(path, fn)
 
 
+def get_opera_composite_filename(radar_archive_path, opera_product, time):
+    timestamp = (
+        f"{time.year}{time.month:02d}{time.day:02d}{time.hour:02d}{time.minute:02d}00"
+    )
+    if opera_product == "ODYSSEY":
+        prodpath = "Odyssey"
+        prodid = "T_PAAH21"
+    else:
+        prodpath = "NIMBUS"
+        prodid = "T_PAAH22"
+
+    filename = f"{prodid}_C_EUOC_{timestamp}.hdf"
+    filename = os.path.join(
+        radar_archive_path,
+        f"{time.year}",
+        f"{time.month:02d}",
+        f"{time.day:02d}",
+        "eu_compo",
+        prodpath,
+        filename,
+    )
+
+    return filename
+
+
 def read_deterministic_nowcast(time, path, model, leadtimes, bbox=None):
     out = []
 
@@ -99,26 +124,7 @@ def read_nowcast_errors(time, path, model, leadtime):
 
 def read_opera_composite(radar_archive_path, opera_product, time, bbox=None):
     """Read OPERA composite from a HDF5 file in the ODIM format."""
-    timestamp = (
-        f"{time.year}{time.month:02d}{time.day:02d}{time.hour:02d}{time.minute:02d}00"
-    )
-    if opera_product == "ODYSSEY":
-        prodpath = "Odyssey"
-        prodid = "T_PAAH21"
-    else:
-        prodpath = "NIMBUS"
-        prodid = "T_PAAH22"
-
-    filename = f"{prodid}_C_EUOC_{timestamp}.hdf"
-    filename = os.path.join(
-        radar_archive_path,
-        f"{time.year}",
-        f"{time.month:02d}",
-        f"{time.day:02d}",
-        "eu_compo",
-        prodpath,
-        filename,
-    )
+    filename = get_opera_composite_filename(radar_archive_path, opera_product, time)
 
     importer = pysteps.io.get_method("odim_hdf5", "importer")
     raster, _, _ = importer(filename)
