@@ -1,0 +1,23 @@
+# the same events as in study_events.yaml but with the previous three hours
+# from the start time of the event included
+event1:
+  starttime: "202405302100"
+  endtime: "202405312345"
+  ll_lon: 4
+  ll_lat: 44
+  ur_lon: 17
+  ur_lat: 51
+event2:
+  starttime: "202409142100"
+  endtime: "202409152345"
+  ll_lon: 10
+  ll_lat: 45
+  ur_lon: 30
+  ur_lat: 54
+event3:
+  starttime: "202508032100"
+  endtime: "202508042345"
+  ll_lon: -8
+  ll_lat: 49
+  ur_lon: 2
+  ur_lat: 61
