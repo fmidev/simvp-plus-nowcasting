@@ -1,0 +1,33 @@
+# path containing nowcast plots produced by running plot_nowcast_examples.py
+nowcast_plot_path:
+# selected time
+#nowcast_time: "202405310800"
+#nowcast_time: "202409150200"
+nowcast_time: "202508040300"
+# selected nowcast models
+nowcast_methods: ["observed","simvp_plus","simvp_plus_ensemble_members","steps_ensemble_mean","steps_ensemble_members","extrapolation","simvp_plus_np"]
+# number of plotted nowcast time steps
+num_nowcast_time_steps: 12
+# minimum rain rate: values below this threshold are not plotted
+min_rain_rate: 1
+# outut image resolution
+dpi: 150
+# output path
+output_path:
+
+# manually selected crop rectangles to select the rain rate fields from the
+# plots produced by plot_nowcast_examples.py
+nowcast_crop_rects:
+  "202405310800": [120,1066,34,1215]
+  "202409150200": [52,1134,36,1215]
+  "202508040300": [42,1143,91,1215]
+
+# plotted labels
+method_labels:
+  extrapolation: Extrapolation
+  observed: Observed
+  simvp_plus: SimVP+-D
+  simvp_plus_np: SimVP+-D-NP
+  steps_ensemble_mean: STEPS-M
+  simvp_plus_ensemble_members: SimVP+-E
+  steps_ensemble_members: STEPS-E

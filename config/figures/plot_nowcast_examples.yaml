@@ -1,0 +1,83 @@
+radar_archive_path:
+
+nowcasts:
+  # path containing deterministic nowcasts 
+  deterministic_path:
+  # path containing ensemble nowcasts
+  ensemble_path:
+  # selection of nowcasts and observations to plot
+  methods: ["observed","extrapolation","simvp_plus","simvp_plus_ensemble_members","steps_ensemble_mean","steps_ensemble_members","simvp_plus_np"]
+  # time step of the nowcasts
+  timestep: 15
+  # number of ensemble members in the nowcasts
+  num_ensemble_members: 48
+  # maximum lead time to plot (minutes)
+  max_leadtime: 180
+
+plotting:
+  # minimum rain rate to plot
+  # rain rates below this value are not plotted and are excluded from the
+  # colorbar
+  min_rain_rate: 1
+  # set to true to plot with a basemap
+  basemap: true
+  # number of ensemble members to plot
+  num_ensemble_members: 1
+
+# applicable if basemap is set to true
+georef:
+  projection: "+proj=laea +lat_0=55.0 +lon_0=10.0 +x_0=1950000.0 +y_0=-2100000.0 +units=m +ellps=WGS84"
+  ll_lon: -10.434599999137568
+  ll_lat: 31.74619995126678
+  ur_lon: 57.8119032106317
+  ur_lat: 67.62104536996274
+
+# event selection
+events:
+  event1:
+    starttime: 202405310800
+    endtime: 202405310800
+    # applicable if basemap is true
+    ll_lon: 4
+    ll_lat: 44
+    ur_lon: 17
+    ur_lat: 51
+    # applicable if basemap is false
+    x_min: 734
+    y_min: 1260
+    x_max: 1220
+    y_max: 1651
+  event2:
+    starttime: 202409150200
+    endtime: 202409150200
+    # applicable if basemap is true
+    ll_lon: 10
+    ll_lat: 45
+    ur_lon: 30
+    ur_lat: 54
+    # applicable if basemap is false
+    x_min: 975
+    y_min: 1013
+    x_max: 1621
+    y_max: 1605
+  event3:
+    starttime: 202508040300
+    endtime: 202508040300
+    # applicable if basemap is true
+    ll_lon: -8
+    ll_lat: 52
+    ur_lon: 2
+    ur_lat: 61
+    # applicable if basemap is false
+    x_min: 323
+    y_min: 703
+    x_max: 759
+    y_max: 1130
+    #x_min: 220
+    #y_min: 670
+    #x_max: -1120
+    #x_max: 780
+    #y_max: -970
+    #y_max: 1230
+
+output_path:
