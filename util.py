@@ -17,7 +17,7 @@ def defaultdict_to_dict(d):
 def get_bounding_box(bb_ll_lon, bb_ll_lat, bb_ur_lon, bb_ur_lat, config):
     cgr = config["georef"]
 
-    proj = pyproj.Proj(config["georef"]["projection"])
+    proj = pyproj.Proj(cgr["projection"])
 
     ll_x, ll_y = proj(cgr["ll_lon"], cgr["ll_lat"])
     ur_x, ur_y = proj(cgr["ur_lon"], cgr["ur_lat"])

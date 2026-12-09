@@ -1,0 +1,20 @@
+input:
+  # event defintion file in the main directory
+  event_file:
+  # path containing OPERA rain rate composites
+  opera_path:
+
+# OPERA grid definition
+georef:
+  projection: "+proj=laea +lat_0=55.0 +lon_0=10.0 +x_0=1950000.0 +y_0=-2100000.0 +units=m +ellps=WGS84"
+  ll_lon: -10.434576838640398
+  ll_lat: 31.746215319325056
+  ur_lon: 57.81196475014995
+  ur_lat: 67.62103710275053
+  xsize: 1900
+  ysize: 2200
+
+output:
+  # output file name
+  filename: rain_rate_values.dat.gz
+
