@@ -1,0 +1,20 @@
+input:
+  # path containing OPERA radar composites
+  opera_path:
+  # path containing the deterministic SimVP+ nowcasts
+  nowcast_path:
+  # selecte time
+  time: "202508040300"
+  # selected subregion in the full composite
+  crop_rect: [670,-970,220,-1120]
+
+thresholds:
+  # minimum rain rate value to include in parameter estimation of the
+  # perturbation generator
+  rainrate: 0.5
+  # minimum plotted rain rate
+  plotted_rainrate: 1
+
+output:
+  # selected lead times
+  leadtimes: [15,30,60,180]

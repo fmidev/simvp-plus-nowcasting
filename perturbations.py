@@ -55,7 +55,9 @@ def estimate_generator(errors, plot_figures=False, leadtime=None):
         plt.xlabel("Observed / forecast rain rate", fontsize=14)
         plt.ylabel("Relative frequency", fontsize=14)
 
-        plt.savefig("nowcast_error_distribution.png", bbox_inches="tight", dpi=300)
+        plt.savefig(
+            f"nowcast_error_distribution_{leadtime}.png", bbox_inches="tight", dpi=300
+        )
         plt.close()
 
     pert_gen = {}
@@ -76,9 +78,7 @@ def estimate_generator(errors, plot_figures=False, leadtime=None):
             sample_acf_ = np.fft.ifftshift(sample_acf)
             sample_acf_[sample_acf_ < 1e-2] = 1e-2
 
-            im = plt.imshow(
-                sample_acf_.T, cmap=cm.plasma, norm="log", vmin=1e-2, vmax=1
-            )
+            im = plt.imshow(sample_acf_, cmap=cm.plasma, norm="log", vmin=1e-2, vmax=1)
 
             cb = fig.colorbar(im)
             cb.set_label("Correlation", fontsize=14)
@@ -89,7 +89,9 @@ def estimate_generator(errors, plot_figures=False, leadtime=None):
             plt.xlabel("Distance (km)", fontsize=14)
             plt.ylabel("Distance (km)", fontsize=14)
 
-            plt.savefig("nowcast_error_sample_acf.png", bbox_inches="tight", dpi=300)
+            plt.savefig(
+                f"nowcast_error_sample_acf_{leadtime}.png", bbox_inches="tight", dpi=300
+            )
             plt.close()
 
         acf = inv_acf_mapping(sample_acf)
@@ -99,7 +101,7 @@ def estimate_generator(errors, plot_figures=False, leadtime=None):
             fig = plt.figure()
 
             fitted_acf = np.fft.ifftshift(acf)
-            im = plt.imshow(fitted_acf.T, cmap=cm.plasma, norm="log", vmin=1e-4, vmax=1)
+            im = plt.imshow(fitted_acf, cmap=cm.plasma, norm="log", vmin=1e-4, vmax=1)
             cb = fig.colorbar(im)
             cb.set_label("Correlation", fontsize=14)
 
@@ -109,7 +111,9 @@ def estimate_generator(errors, plot_figures=False, leadtime=None):
             plt.xlabel("Distance (km)", fontsize=14)
             plt.ylabel("Distance (km)", fontsize=14)
 
-            plt.savefig("nowcast_error_fitted_acf.png", bbox_inches="tight", dpi=300)
+            plt.savefig(
+                f"nowcast_error_fitted_acf_{leadtime}.png", bbox_inches="tight", dpi=300
+            )
             plt.close()
 
         acf_fft_ampl = np.sqrt(np.abs(np.fft.rfft2(acf)))
@@ -120,7 +124,9 @@ def estimate_generator(errors, plot_figures=False, leadtime=None):
             im = plt.imshow(acf_fft_ampl, cmap=cm.plasma)
             cb = fig.colorbar(im)
 
-            plt.savefig("nowcast_acf_fft_ampl.png", bbox_inches="tight", dpi=300)
+            plt.savefig(
+                f"nowcast_acf_fft_ampl_{leadtime}.png", bbox_inches="tight", dpi=300
+            )
             plt.close()
     else:
         distpar = None
@@ -336,6 +342,7 @@ def _fit_lognormal_distribution(errors, mask):
 
 
 def _get_acf_params(p):
+    """Get ACF function parameters from the given parameter vector."""
     return p[0], p[1], p[2], p[3] * p[2]
 
 
