@@ -1,0 +1,37 @@
+input:
+  # path containing deterministic nowcasts
+  nowcast_path:
+  # path containing ensemble nowcasts
+  ensemble_nowcast_path:
+  # name of the data source to use for observed rain rates
+  # see datasources.yaml in the parent directory
+  datasource: opera_nimbus_rain_rate
+  # file containing the event definitions
+  event_file: study_events.yaml
+
+input_processing:
+  # minimum rain rate value
+  # values below this threshold are set to zero before calculating the RAPSDs
+  zero_rain_rate_threshold: 0.5
+
+# grid definition of the OPERA radar composites
+georef:
+  projection: "+proj=laea +lat_0=55.0 +lon_0=10.0 +x_0=1950000.0 +y_0=-2100000.0 +units=m +ellps=WGS84"
+  ll_lon: -10.434576838640398
+  ll_lat: 31.746215319325056
+  ur_lon: 57.81196475014995
+  ur_lat: 67.62103710275053
+  xsize: 1900
+  ysize: 2200
+
+nowcasts:
+  # the nowcast models for which to calculate the RAPSDs
+  methods: ["extrapolation","simvp_plus","simvp_plus_ensemble_member","steps_ensemble_mean","steps_ensemble_member","simvp_plus_np"]
+  # number of time steps in the nowcasts
+  num_timesteps: 12
+  # number of ensemble members in the nowcasts
+  num_ensemble_members: 48
+
+output:
+  # output path
+  path:
