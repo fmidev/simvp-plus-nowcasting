@@ -1,0 +1,13 @@
+# path containing the verification metrics calculated by running
+# calculate_probabilistic_metrics.py
+verification_path: /home/users/spulkkin/tmp/INLINE/verification
+# nowcast models for which to plot the histograms
+nowcast_methods: ["simvp_plus","steps"]
+# selected lead times and rain rate thresholds
+lead_times: [15,30,60,120,180]
+precip_thresholds: [1,5,10]
+# y-axis limits
+axis_y_limits: [0.001,1]
+# output path
+output_path:
+

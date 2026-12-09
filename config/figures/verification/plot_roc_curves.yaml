@@ -1,0 +1,16 @@
+# path containing the verification metrics calculated by running
+# calculate_probabilistic_metrics.py
+data_path:
+# output path
+output_path:
+
+# combinations of lead times and rain rate thresholds in the ROC curve plots
+fixed_lead_times: [30,60,120]
+selected_lead_times: [15,30,60,120,180]
+fixed_thresholds: [1,5,10]
+selected_thresholds: [1,2,5,10]
+
+# names of the nowcast models shown in the plots
+method_labels:
+  simvp_plus: SimVP+
+  steps: STEPS

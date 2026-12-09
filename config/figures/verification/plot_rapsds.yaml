@@ -1,0 +1,30 @@
+# path containing the RAPSD curves calculated by running calculate_rapsds.py
+analysis_path: /data/seppo/INLINE/nowcast_paperi/verification
+# if set to true, normalized the RAPSD curves so that they integrate to one
+normalize_rapsds: false
+# the nowcast models and observations for which to plot the RAPSD curves
+# use this when plotting figure 19
+analysis_types: ["extrapolation","simvp_plus","simvp_plus_ensemble_member","steps_ensemble_mean","steps_ensemble_member","observed"]
+# use this when plotting figure A7
+#analysis_types: ["simvp_plus","simvp_plus_np","observed"]
+# configurations of label positions, colors and legends
+text_y_pos_adj: [-0.34,-0.04,0.40,-0.1,-0.33,0.06]
+# use this when plotting figure 19
+curve_colors: ["tab:blue","tab:orange","tab:green","tab:red","tab:purple","tab:brown"]
+# use this when plotting figure A7
+#curve_colors: ["tab:orange","tab:pink","tab:brown"]
+# use this when plotting figure 19
+legend_order: [2,5,1,0,4,3]
+# use this when plotting figure A7
+# legend_order: [0,1,2]
+# output path
+output_path:
+
+# labels of the nowcast models shown in the figure
+method_labels:
+  extrapolation: Extrapolation
+  simvp_plus: SimVP+-D
+  steps_ensemble_mean: STEPS-M
+  simvp_plus_ensemble_member: SimVP+-E
+  steps_ensemble_member: STEPS-E
+  simvp_plus_np: SimVP+-D-NP

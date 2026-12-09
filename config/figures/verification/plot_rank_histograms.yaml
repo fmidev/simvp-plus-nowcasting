@@ -1,0 +1,10 @@
+# path containing the verification metrics calculated by running
+# calculate_probabilistic_metrics.py
+data_path:
+# output path
+output_path:
+
+# names of the nowcast models shown in the plots
+method_labels:
+  simvp_plus: SimVP+
+  steps: STEPS

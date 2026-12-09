@@ -1,0 +1,16 @@
+paths:
+  data:
+  output:
+
+input:
+  # the spatial scale used when calculating the FSS (kilometers)
+  spatial_scale: 2
+
+plotting:
+  markers: [o,s,D,p,^,v]
+  max_leadtime: 180
+
+method_labels:
+  extrapolation: Extrapolation
+  simvp_plus: SimVP+-D
+  steps_ensemble_mean: STEPS-M

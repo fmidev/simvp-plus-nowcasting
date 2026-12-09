@@ -1,0 +1,20 @@
+paths:
+  data:
+  output:
+
+plotting:
+  colors: ["tab:blue","tab:orange","tab:green","tab:red","tab:purple","tab:brown"]
+  linestyles: ["-","-","-","-","-","-"]
+  #linestyles: ["-",":","--","-."]
+  markers: ["o","s","D","p","^","v"]
+  #markers: ["none","none","none","none","none","none"]
+  linewidth: 3
+  # the maximum rain rate to use in the plot of maximum useful lead times
+  max_leadtime_max_rain_rate: 3
+
+method_labels:
+  extrapolation: Extrapolation
+  persistence: Persistence
+  simvp_plus: SimVP+-D
+  steps_ensemble_mean: STEPS-M
+  #simvp_plus_np: SimVP+-D-NP

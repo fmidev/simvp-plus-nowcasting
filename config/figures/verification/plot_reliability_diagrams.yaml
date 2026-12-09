@@ -1,0 +1,12 @@
+# path containing the verification metrics calculated by running
+# calculate_probabilistic_metrics.py
+verification_path:
+# nowcast models for which to plot the reliability diagrams
+nowcast_methods: ["simvp_plus","steps"]
+# combinations of lead times and rain rate thresholds in the reliability diagrams
+fixed_lead_times: [30,60,120]
+plotted_lead_times: [15,60,180]
+fixed_thresholds: [1,5,10]
+plotted_thresholds: [1,5,10]
+# output path
+output_path:
