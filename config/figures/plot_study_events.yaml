@@ -1,0 +1,31 @@
+# event definitions
+events:
+  event1:
+    ll_lon: 4
+    ll_lat: 44
+    ur_lon: 17
+    ur_lat: 51
+    number_x: 2250000
+    number_y: -2700000
+  event2:
+    ll_lon: 10
+    ll_lat: 45
+    ur_lon: 30
+    ur_lat: 54
+    number_x: 3080000
+    number_y: -2200000
+  event3:
+    ll_lon: -8
+    ll_lat: 49
+    ur_lon: 2
+    ur_lat: 61
+    number_x: 1350000
+    number_y: -1590000
+
+# map projection to use
+output:
+  projection: "+proj=laea +lat_0=55.0 +lon_0=10.0 +x_0=1950000.0 +y_0=-2100000.0 +units=m +ellps=WGS84"
+  ll_lon: -10.434599999137568
+  ll_lat: 31.74619995126678
+  ur_lon: 57.8119032106317
+  ur_lat: 67.62104536996274
