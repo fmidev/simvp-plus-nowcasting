@@ -1,6 +1,6 @@
-"""Plot the figures produced by running plot_nowcast_examples.py in a table.
-When running plot_nowcast_examples.py, set basemap to 'false' in the
-configuration file."""
+"""Plot the figures produced by running plot_nowcast_examples.py in a table
+(figures A2-A4 in the manuscript). When running plot_nowcast_examples.py, set
+basemap to 'false' in the configuration file."""
 
 from datetime import datetime
 import os

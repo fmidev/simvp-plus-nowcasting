@@ -1,5 +1,5 @@
-"""Example plots of different nowcasts and observed precipitation (figure 11
-in the manuscript)."""
+"""Example plots of different nowcasts and observed precipitation (figures 6,
+9 and  11 in the manuscript)."""
 
 from datetime import datetime, timedelta
 import os
