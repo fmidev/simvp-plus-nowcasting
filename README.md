@@ -57,4 +57,4 @@ Each of the above scripts has the corresponding yaml configuration file in the [
 
 The SimVP model used in this study is available in the [OpenSTL library](https://github.com/chengtan9907/OpenSTL). The SimVP model trained with the study dataset can be found in the [trained_models](https://github.com/fmidev/simvp-plus-nowcasting/tree/main/trained_models) directory.
 
-See a [separate page](training/README_training.md) for documentation of training the SimVP model.
+See a [separate page](simvp_training/README_training.md) for documentation of training the SimVP model.
