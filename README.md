@@ -56,3 +56,5 @@ This will install the necessary packages from [conda-forge](https://conda-forge.
 Each of the above scripts has the corresponding yaml configuration file in the [config](https://github.com/fmidev/simvp-plus-nowcasting/tree/main/config) directory. The [data source configuration file](https://github.com/fmidev/simvp-plus-nowcasting/blob/main/config/datasources.yaml) is used by all scripts.
 
 The SimVP model used in this study is available in the [OpenSTL library](https://github.com/chengtan9907/OpenSTL). The SimVP model trained with the study dataset can be found in the [trained_models](https://github.com/fmidev/simvp-plus-nowcasting/tree/main/trained_models) directory.
+
+See a [separate page](README_training.md) for documentation of training the SimVP model.
