@@ -2,9 +2,6 @@
 
 This repository contains Python codes for the article _Pan-European precipitation nowcasting by combining a convolutional neural network with statistical post-processing_ by Seppo Pulkkinen and Heikki Myllykoski submitted to _Artificial Intelligence for the Earth Systems_.
 
-[](Add Zenodo badge here if submitted to Zenodo)
-
-
 ## Installation
 
 The scripts in this repository are written in Python. The recommended way is to use conda and the environment file included in this repository:
